@@ -1,0 +1,11 @@
+{
+  "title": "Fahari Wheels — Car Hire in Nairobi, Kenya",
+  "description": "Explore sedan, SUV and van hire in Nairobi with Fahari Wheels, plus chauffeur services, airport transfers and long-term rental enquiries.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
